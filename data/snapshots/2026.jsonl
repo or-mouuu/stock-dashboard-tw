@@ -251,3 +251,4 @@
 {"date":"2026-12-25","totalValue":617215,"totalCost":584483,"tw":{"value":549850,"cost":535000},"us":{"value":67365,"cost":49483},"gold":{"value":0,"cost":0},"usdTwd":32.98899841308594,"cash":450000}
 {"date":"2026-12-26","totalValue":617347,"totalCost":584581,"tw":{"value":549850,"cost":535000},"us":{"value":67497,"cost":49581},"gold":{"value":0,"cost":0},"usdTwd":33.0536994934082,"cash":450000}
 {"date":"2026-12-29","totalValue":626630,"totalCost":584497,"tw":{"value":559500,"cost":535000},"us":{"value":67130,"cost":49497},"gold":{"value":0,"cost":0},"usdTwd":32.99800109863281,"cash":450000}
+{"date":"2026-12-30","totalValue":626620,"totalCost":584581,"tw":{"value":559500,"cost":535000},"us":{"value":67120,"cost":49581},"gold":{"value":0,"cost":0},"usdTwd":33.05400085449219,"cash":450000}
